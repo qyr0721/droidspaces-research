@@ -12,7 +12,7 @@ Droidspaces 的 GPU / anland 显示机理，以及"虚拟屏 + Sunshine 硬件�
 |---|---|
 | [`docs/droidspaces-gpu-and-anland.md`](docs/droidspaces-gpu-and-anland.md) | Droidspaces v7.3.0 源码级核对：GPU 节点如何进容器、freedreno/kgsl 怎么直达、anland broker 的鉴权与缓冲区归属。每条结论带 `path:line` 与复核命令 |
 | [`docs/droidspaces-virtual-display-sunshine.md`](docs/droidspaces-virtual-display-sunshine.md) | 虚拟屏 + Sunshine 方案：A/B/C/D 四条路线对比、Droidspaces 配置处方、P0–P4 验收、10 条风险 |
-| [`tools/probe-device.sh`](tools/probe-device.sh) | 设备能力探测（GPU 节点、MediaCodec 编码器、`VK_KHR_video_encode_*`、anland socket），决定走哪条编码路线 |
+| 设备探测脚本 | 留在 `anland-webrtc` 的 `tools/probe-device.sh`（GPU 节点、MediaCodec 编码器、`VK_KHR_video_encode_*`、anland socket），两个方向都用它，不重复放 |
 
 ## 三句话结论
 
